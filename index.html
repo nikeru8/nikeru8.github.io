@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>鍾建安週報｜大局觀與中美博弈邏輯網</title>
+<meta name="description" content="整理自鍾建安 2026 年公開交易週報。大局觀與中美博弈的口述邏輯網，不是投資建議。">
+<style>
+  :root {
+    --bg: #f4efe6;
+    --ink: #1c1915;
+    --muted: #5c564c;
+    --line: #d9d0c3;
+    --card: #fffaf3;
+    --accent: #0f6e6e;
+    --accent-2: #8c3f2a;
+    --chip: #efe6d6;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Songti TC", "PingFang TC", serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.65;
+  }
+  header, main { width: min(1080px, calc(100% - 32px)); margin: 0 auto; }
+  header { padding: 36px 0 8px; }
+  h1 { font-size: clamp(28px, 4vw, 44px); line-height: 1.2; margin: 0 0 8px; font-weight: 650; }
+  .lead { color: var(--muted); margin: 0 0 8px; max-width: 46rem; }
+  .note {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--accent-2);
+    padding: 10px 14px;
+    margin: 16px 0 8px;
+    font-size: 15px;
+  }
+  .layout { display: grid; grid-template-columns: 280px 1fr; gap: 22px; padding: 18px 0 64px; }
+  nav { display: flex; flex-direction: column; gap: 8px; align-content: start; }
+  nav button {
+    text-align: left;
+    font: inherit;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 10px 12px;
+    cursor: pointer;
+    color: var(--ink);
+  }
+  nav button small { display: block; color: var(--muted); font-size: 13px; }
+  nav button.active { border-color: var(--accent); background: #e7f3f2; }
+  article {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 22px 22px 8px;
+  }
+  article h2 { margin: 0 0 8px; font-size: 26px; }
+  article h3 { margin: 22px 0 8px; font-size: 18px; }
+  .when { color: var(--accent); font-size: 14px; letter-spacing: 0.04em; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; margin: 8px 0 16px; }
+  th, td { border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; padding: 8px 8px 8px 0; }
+  th { color: var(--muted); font-weight: 600; }
+  .flow { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 12px 0 18px; }
+  .flow span, .box {
+    background: var(--chip);
+    border-radius: 999px;
+    padding: 6px 12px;
+    font-size: 14px;
+  }
+  .flow i { font-style: normal; color: var(--accent-2); }
+  ul { padding-left: 1.2em; }
+  footer { color: var(--muted); font-size: 13px; padding-bottom: 18px; }
+  @media (max-width: 800px) {
+    .layout { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>大局觀與中美博弈邏輯網</h1>
+  <p class="lead">鍾建安 2026 年公開「交易週報」裡，把新聞收成因果的那一套。點左邊每個節點，看這一條鏈怎麼接上下一條。</p>
+  <p class="note">閱讀筆記，整理自 YouTube @jiananzhong 的公開週報逐字稿，涵蓋 2026-03-29 與 2026-10-18 至 2026-11-28 共 8 支。價位是他當下口述。這不是投資建議，也不是重新查證後的行情。6 月康和《大局觀論述》他多次叫人回去看，完整講稿不在這 8 支裡。</p>
+</header>
+<main class="layout">
+  <nav id="nav"></nav>
+  <article id="panel"></article>
+</main>
+<footer>節點順序就是他的推理順序：舊遊戲失效，才要弄垮中國；債要化掉，才走出通膨與短債；升息有鋼索；人民幣用兩本帳解釋；黃金是第二條出路；股市是搬錢的桌子；台股只在最後落點。</footer>
+<script>
+const nodes = [
+  {
+    id: "rules",
+    title: "大局觀怎麼用",
+    sub: "三條操作規則",
+    when: "八支週報反覆出現",
+    html: `
+      <p>他說的大局觀不是新聞摘要，是先把數字串成因果，再決定能不能照新聞做。</p>
+      <ul>
+        <li>新聞只負責告訴你局勢。下單看數字和 K 棒。</li>
+        <li>價格趨勢決定多空方向。其餘因素只決定部位大小。部位可以是零，也就是觀望。</li>
+        <li>看到 A 市場弱，就去處理 A。費半弱，他要看的是韓股，不是台股。</li>
+      </ul>
+      <p>這一層用月線、週線看。他說自己從 2022 年講到現在，黃金和通膨都屬於這層。最怕崩盤的是美國自己，因為美股、美債在它的資產負債表上。</p>`
+  },
+  {
+    id: "old",
+    title: "舊遊戲為什麼卡住",
+    sub: "中美博弈的起點",
+    when: "2026-10-24",
+    html: `
+      <div class="flow"><span>美元升息</span><i>→</i><span>錢吸回美國</span><i>→</i><span>別國股市、房市、經濟泡沫被戳破</span><i>→</i><span>降息再把錢灌出去</span><i>→</i><span>再升息收割</span></div>
+      <p>以前升息，十塊美元裡有九塊、十塊跑回美國。現在有兩塊、三塊、五塊被中國分走。金融泡沫的漲和破，背後就是美元升貶，對應升息、降息。中國一卡住，這套收割就失效。所以他的結論是：美國一定要弄垮中國。</p>
+      <p>資金比例他從 11 月起用同一組數字：100 份裡約 70 到 80 份去美國，約 20 到 30 份去中國。人民幣不在美元指數那一籃裡，所以美元指數漲，推不出人民幣必須貶。</p>`
+  },
+  {
+    id: "debt",
+    title: "債怎麼化掉",
+    sub: "通膨、滯脹、短債",
+    when: "10-18 起，11-28 講最完整",
+    html: `
+      <table>
+        <tr><th>步驟</th><th>他的推理</th></tr>
+        <tr><td>起點</td><td>美國欠到約 40 到 41 兆。若全按新利息滾，一年利息超過一年軍費。</td></tr>
+        <tr><td>不還本</td><td>黃金他稱為命根。拿出來還債等於把命交給別人。認真還債他認為美國不做。</td></tr>
+        <tr><td>不靠偷印</td><td>印了會被看見。於是用通膨賴帳：欠你 100 美元，購買力削成 50、20。</td></tr>
+        <tr><td>對應的盤</td><td>CRB、原油走高就是這條路。2022 俄烏之後他一直稱為滯脹。咖啡、便當、水電都在漲。</td></tr>
+        <tr><td>油為什麼可以貴</td><td>他說美國已是最大石油出口國。別人要花更多本幣換美元，再買更貴的油、原物料、高階晶片。</td></tr>
+        <tr><td>借錢的形狀</td><td>30 年期 5% 他認為借不到，可能要 6% 到 10%。實際在滾一年以內的短債，大約 5%。</td></tr>
+        <tr><td>終局</td><td>玩金融仍強，不等於不會崩。帝國衰敗從貿易赤字開始。美國從戰後最大債權國變成最大債務國。有鑄幣權，所以印鈔暫時不會變成惡性通膨那種面額。</td></tr>
+      </table>
+      <p>11 月 1 日他拿這條鏈去否定表面敘事。為了選票，通膨該壓、利率該升、物價該跌。放進美元保衛戰之後，通膨是化債要用的。</p>`
+  },
+  {
+    id: "hike",
+    title: "升息走鋼索",
+    sub: "歐債、AI 企業債、美債",
+    when: "2026-11-01、11-07",
+    html: `
+      <div class="flow"><span>美債要借到錢</span><i>→</i><span>歐債靠讓歐洲亂來拆</span><i>→</i><span>AI 企業債不能一口氣打死</span><i>→</i><span>所以不能暴力升息</span></div>
+      <ul>
+        <li>跟美債搶資金的有三方：全世界的錢、德國與歐盟的債券、AI 企業債。</li>
+        <li>歐洲利息再高，只要夠亂，錢就不敢去。</li>
+        <li>企業不能印鈔。升太快，AI 泡沫先破，美國自己正在造的夢也破。</li>
+        <li>不升，錢又被企業債和別國分流。甲骨文企業債他在 11 月 28 日念到 8% 多，美債約 4% 到 5%。</li>
+      </ul>
+      <p>11 月 7 日補了打下來的用途。殖利率沿 3%、4%、5% 往上，是借不到錢。把 AI、那斯達克、費半打下來，他估計高科技市值大約去掉 1 兆美元，現金轉去買美債，2 年、3 年、10 年殖利率跟著掉。長債仍難借：5% 或 5.5% 也只敢借半年到一年。</p>`
+  },
+  {
+    id: "rmb",
+    title: "人民幣為什麼能一起強",
+    sub: "金融帳對經常帳",
+    when: "2026-10-18、10-24",
+    html: `
+      <ul>
+        <li>金融帳外流。中國利息他念 1% 到 3%，美國 5% 到 7%，熱錢去美國。</li>
+        <li>經常帳流入更大。出口賺外匯。商人毛利只有約 5% 到 10%，人民幣若繼續升，晚匯回會把利潤匯掉，所以提早把美元換回人民幣。</li>
+        <li>戰爭採購原物料、半成品、鋼鐵，他說最後仍繞回中國，因為最便宜。工廠資本也從歐洲、日本往中國移。</li>
+        <li>兩帳相抵，流向中國的比較多。美元指數強的同時，人民幣對美元仍升值。台幣兌人民幣他在 10 月 18 日念到約 4.7 到 4.8，逼近 5。</li>
+      </ul>
+      <p>中國要這筆錢的方式和美國不同。他稱為脫虛向實：不要炒房、炒股，要的是開下去能做 10 年、20 年的工廠。人民幣強，不能套用「美元強所以美股強」。</p>
+      <p>中國也不肯貶值去幫美國壓通膨。貶值等於讓美國買到便宜貨。他說這就是短兵相接的地方。11 月 7 日和 11 月 15 日人民幣改為小貶，他改判那一週美國的局做成功。</p>`
+  },
+  {
+    id: "gold",
+    title: "黃金是第二條出路",
+    sub: "長期買，短期可打壓",
+    when: "03-29 到 11-28",
+    html: `
+      <table>
+        <tr><th>尺度</th><th>他的位置</th></tr>
+        <tr><td>長期</td><td>美元信用變差，要找有信用的替代。央行整體仍在買。中國 10 月他說仍大買。霸權若守不住，黃金會噴出。</td></tr>
+        <tr><td>週期</td><td>5 年、10 年、20 年。追高喊 6000、喊 1 萬，是短線狂熱。</td></tr>
+        <tr><td>短期下跌</td><td>定價權還在西方。錢若跑去黃金，美債就更借不到，所以要打壓黃金，把「最安全」留在美債。</td></tr>
+        <tr><td>買方</td><td>中國不急。越跌越買，只求跌勢變緩，不急著拉新高。</td></tr>
+      </table>
+      <p>3 月 29 日他先把紙白銀、紙黃金和實物切開。美元體系若不行，他點名的實物是石油、黃金、貴金屬、稀土、商品。11 月之後黃金失守 4000，11 月 21 日他念到 3539，11 月 28 日連頸線都破，長期看法沒有改。</p>
+      <p>美國最不想看到的分流有兩個：黃金，以及中國。油價有時被他併進沒完全照劇本的那一側。</p>`
+  },
+  {
+    id: "stocks",
+    title: "股市是搬錢的桌子",
+    sub: "兩套劇本",
+    when: "6 月演講，11-15 重講",
+    html: `
+      <ol>
+        <li>舊劇本：弄崩，印錢，抄底。他說被中國和黃金卡住。</li>
+        <li>現在這套：大區間、大波動。從高檔跌 20% 被叫做空頭，再把 20% 吃回來。A 打下來錢去 B，B 追高再打下來，錢回 A。他稱為洗盤。</li>
+      </ol>
+      <p>所以美元強、美股跌，可以同時成立。錢回美國是去買國債，不是去抬股市。歐股新聞很亂，指數可以更強。法國示威最兇的時候，他看到的是反彈最快。先跌的市場先反彈。</p>
+      <p>強弱骨架幾乎每週重排，順序不變：美國內部是標普、道瓊偏穩，那斯達克次之，費半最弱。亞洲是韓股貼費半，日經在中間，台股強過這兩個、接近標普。殺韓股、日股時，台股可以還在上面；換成台股波動變大時，韓股的 K 棒已經縮小。</p>
+      <p>收割時點他不猜。日股再跌 50%、美國抄進來再漲回去，11 月 28 日他明確標成假設，用來說明修復美國資產負債表，不是預測。錢若沒有從美債、歐股移回美股和亞股，他才把那個狀態叫做崩盤。</p>`
+  },
+  {
+    id: "tw",
+    title: "落到台股",
+    sub: "大局觀停在線型前面",
+    when: "3 月到 11 月 28 日",
+    html: `
+      <p>大局觀給的是：美國不想讓它真崩，所以新聞恐慌不必照單全收。線型給的是當週方向。兩者衝突時，他站線型。</p>
+      <table>
+        <tr><th>日期</th><th>台股</th><th>他掛出的關卡</th></tr>
+        <tr><td>03-29</td><td>還沒有變成盤整偏空</td><td>夜盤 32244。下緣 31000，守不住才跟著喊空</td></tr>
+        <tr><td>10-18</td><td>盤整偏多</td><td>現貨摸到 46000 才改區間。期貨不算</td></tr>
+        <tr><td>10-24</td><td>強度接近標普</td><td>標普約 7600 才轉弱</td></tr>
+        <tr><td>11-01</td><td>仍是震盪整理。個股做多強勢股</td><td>振幅大約上下 3000 點。那斯達克改盤整偏空</td></tr>
+        <tr><td>11-07</td><td>此時是空方，等救援成功</td><td>費半已破七月低點</td></tr>
+        <tr><td>11-15</td><td>並不弱，也不逆著線型喊多</td><td>費半、韓股要站回七月低點並且越走越高</td></tr>
+        <tr><td>11-21</td><td>盤整偏空，不要猜底部</td><td>要空就等反彈，不要追</td></tr>
+        <tr><td>11-28</td><td>仍偏空。K 棒亂，部位可以是零</td><td>觀望。價格趨勢決定方向，其他只決定部位</td></tr>
+      </table>
+      <p>部位規則來自 6 月那場：年底前大區間，做多用約一成。看錯、不停損、一路攤平，他認為沒有人救得了。12 月 11 日台北粉絲見面會，他留到現場再講。</p>`
+  }
+];
+const nav = document.getElementById("nav");
+const panel = document.getElementById("panel");
+function show(id) {
+  const node = nodes.find(n => n.id === id);
+  [...nav.children].forEach(btn => btn.classList.toggle("active", btn.dataset.id === id));
+  panel.innerHTML = `<p class="when">${node.when}</p><h2>${node.title}</h2>${node.html}`;
+}
+nodes.forEach((node, i) => {
+  const btn = document.createElement("button");
+  btn.dataset.id = node.id;
+  btn.innerHTML = `${node.title}<small>${node.sub}</small>`;
+  btn.addEventListener("click", () => show(node.id));
+  nav.appendChild(btn);
+  if (i === 0) btn.classList.add("active");
+});
+show(nodes[0].id);
+</script>
+</body>
+</html>
